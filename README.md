@@ -24,7 +24,8 @@ The dataset includes the following features for various stars:
 
 
 ## Results
-- **Model Accuracy**: The XGBoost model achieved **100% accuracy** in predicting star types.
+- **Model Accuracy**: The XGBoost model averaged **about 98% accuracy** in repeated 5-fold cross-validation on 240 stars.
+  - *Correction: the final report PDF lists 100%. That score was measured on the same stars used for training, so the cross-validated result above replaces it.*
 - **Key Insights**: The analysis confirmed significant correlations between physical attributes and evolutionary stages, reinforcing the predictability of celestial dynamics.
 
 ## Technologies Used
